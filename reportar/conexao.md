@@ -14,12 +14,10 @@
 > 📸 Sempre encaminhar a imagem do erro, exemplo abaixo: (CURL error code 28)
 >
 > Junto a imagem, o IP do player q não consegui conectar.
->
-> ```
-> https://meuip.com/
-> ```
 
-<figure><img src="../.gitbook/assets/img1_green.png" alt=""><figcaption></figcaption></figure>
+
+
+<figure><img src="../.gitbook/assets/img1_green.png" alt="" width="563"><figcaption></figcaption></figure>
 
 
 
