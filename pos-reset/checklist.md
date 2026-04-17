@@ -6,7 +6,7 @@ Execute esse check list toda vez que o servidor sofrer um reset. Marque os itens
 **Lembrete:** Essa lista cresce com o tempo. Sempre que surgir um novo ponto de verificação após um RR problemático, adicione aqui.
 {% endhint %}
 
----
+***
 
 ## Conexão e entrada
 
@@ -15,7 +15,7 @@ Execute esse check list toda vez que o servidor sofrer um reset. Marque os itens
 * [ ] F8 roupas — sem bug de skin ou roupa
 * [ ] F8 som — áudio ok
 
----
+***
 
 ## Interface e painéis
 
@@ -25,7 +25,7 @@ Execute esse check list toda vez que o servidor sofrer um reset. Marque os itens
 * [ ] T Chat funcionando
 * [ ] Msg adm — testar anti-zaralho
 
----
+***
 
 ## Permissões e administração
 
@@ -33,7 +33,7 @@ Execute esse check list toda vez que o servidor sofrer um reset. Marque os itens
 * [ ] Bot de adv e ban respondendo
 * [ ] Blips de carro corretos
 
----
+***
 
 ## Facções
 
@@ -43,7 +43,7 @@ Execute esse check list toda vez que o servidor sofrer um reset. Marque os itens
 * [ ] Polyzones dos QGs — armas não saindo do inventário, bala sendo consumida corretamente
 * [ ] Rebote — testar em ao menos 1 fac
 
----
+***
 
 ## Scripts e eventos
 
@@ -52,21 +52,21 @@ Execute esse check list toda vez que o servidor sofrer um reset. Marque os itens
 * [ ] Safe do Mundo Royale — verificar bugs pós RR
 * [ ] Safe geral — verificar antes de iniciar evento de entretenimento
 
----
+***
 
 ## Mapa e locais
 
 * [ ] Praça — spawn de iniciante correto, sem bug nos blips
 * [ ] Píer — sem bug nos blips
 
----
+***
 
 ## Logs do Discord
 
 * [ ] Verificar se algum log de Discord parou de funcionar
 
----
+***
 
 {% hint style="warning" %}
-Se algum item falhar, documente com print e reporte seguindo o guia de [Como reportar bugs](../reportar/bugs.md) ou [Como resolver logs que pararam](../solicitacoes/logs.md).
+Se algum item falhar, documente com print e reporte seguindo o guia de [Como reportar bugs](../) ou [Como resolver logs que pararam](../solicitacoes/logs.md).
 {% endhint %}

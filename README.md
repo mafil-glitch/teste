@@ -1,25 +1,65 @@
-# Guia do Servidor
+# Como reportar e replicar bugs
 
-Bem-vindo ao guia oficial para responsáveis pela cidade.
+Um bom report economiza horas de investigação para os devs — e faz com que o bug seja corrigido muito mais rápido.
 
-Este documento foi criado para padronizar a forma como reportamos bugs, solicitamos alterações e testamos o servidor após resets — garantindo que a informação certa chegue para quem precisa, da forma certa, no momento certo.
+{% hint style="warning" %}
+**Por que isso importa?** A maioria dos bugs fica sem correção não porque os devs não querem resolver, mas porque o report chegou incompleto. Sem contexto, é impossível reproduzir o problema.
+{% endhint %}
 
----
+***
 
-## Por que esse guia existe?
+## Antes de reportar, confirme se é BUG!
 
-A maioria dos problemas que demoram para ser resolvidos não é falta de capacidade técnica — é falta de contexto. Um report incompleto, uma solicitação no lugar errado ou um check pós-RR esquecido pode custar horas de investigação.
+Não reporte na primeira vez que algo estranho acontecer. Faça isso primeiro:
 
-Esse guia resolve isso.
+* [ ] Reproduza o bug em vídeo
+* [ ] Verifiquei se outros players estão com o mesmo problema
+* [ ] Já tenha em mãos print ou vídeo
 
----
+***
 
-## O que você vai encontrar aqui
+## O que colocar no report
 
-- **Reportar** — como documentar bugs, problemas de conexão e crashes de forma que os devs consigam agir rapidamente.
-- **Solicitações** — o caminho certo (tipo de ticket, o que preencher) para cada tipo de pedido.
-- **Pós-Reset (RR)** — check list completo para validar o servidor após cada reset.
+**1. Título claro:** Descreva o problema em uma frase. Ex: _"O Carro não está saindo da garagem"_
 
----
+**2. Passo a passo para reproduzir/replicar:** Liste exatamente o que você fez antes do bug aparecer. Quanto mais detalhado, melhor.
 
-> Sempre que surgir uma situação nova que não está documentada aqui, reporte para que possamos adicionar ao guia.
+**3. Nome da cidade**&#x20;
+
+Nome do script (se souber) \[Checar no f8]
+
+
+
+**5. Script / local** Qual script está envolvido? Qual local no mapa? Qual fac ou personagem?
+
+
+
+***
+
+## Evidências
+
+> 📸 **Insira aqui:** print da tela mostrando o comportamento incorreto
+
+> 🎥 **Insira aqui:** vídeo reproduzindo o problema passo a passo
+
+***
+
+## Exemplos — certo vs. errado
+
+### ❌ Report ruim
+
+> "tá bugado o inventário, some arma"
+
+Sem contexto, sem evidência — impossível investigar.
+
+### ✅ Report completo
+
+> "Ao entrar na polyzone do QG da \[Fac X], a pistola some do slot 1 do inventário. Reproduzi 3x. Vídeo em anexo. Parece começar após o último RR."
+
+Contexto claro, reproduzível, com evidência.
+
+***
+
+{% hint style="info" %}
+**Dica:** Se você não consegue reproduzir o bug com passos escritos, os devs também não conseguem. Tente explicar como se a outra pessoa não tivesse visto nada.
+{% endhint %}

@@ -1,8 +1,8 @@
-# Guia do Servidor
+# Table of contents
 
 ## Reportar
 
-* [Como reportar e replicar bugs](reportar/bugs.md)
+* [Como reportar e replicar bugs](README.md)
 * [Como reportar problemas de conexão](reportar/conexao.md)
 * [Como lidar em situações de crash na cidade](reportar/crash.md)
 * [Quando devo mandar no privado dos devs?](reportar/privado.md)
